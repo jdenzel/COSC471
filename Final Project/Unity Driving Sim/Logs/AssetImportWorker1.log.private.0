@@ -1,0 +1,1709 @@
+Unity Editor version:    6000.4.2f1 (7a4c1aeef971)
+Branch:                  6000.4/staging
+Build type:              Release
+Batch mode:              YES
+macOS version:           Version 26.3.1 (a) (Build 25D771280a)
+Darwin version:          25.3.0
+Architecture:            arm64
+Running under Rosetta:   NO
+Available memory:        16384 MB
+Date:                    2026-05-01T19:57:14Z
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-denzelmabilangan" at "2026-05-01T19:57:14.841819Z"
+
+COMMAND LINE ARGUMENTS:
+/Applications/Unity/Hub/Editor/6000.4.2f1-arm64/Unity.app/Contents/MacOS/Unity
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker1
+-projectPath
+/Users/denzelmabilangan/Development/TU/Unity Driving Sim
+-logFile
+Logs/AssetImportWorker1.log
+-srvPort
+51594
+-licensingIpc
+LicenseClient-denzelmabilangan
+-force-metal
+-job-worker-count
+3
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name AssetImport
+Successfully changed project path to: /Users/denzelmabilangan/Development/TU/Unity Driving Sim
+/Users/denzelmabilangan/Development/TU/Unity Driving Sim
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [8518496512]  Target information:
+
+Player connection [8518496512]  * "[IP] 192.168.1.197 [Port] 0 [Flags] 2 [Guid] 1069687272 [EditorId] 1069687272 [Version] 1048832 [Id] OSXEditor(0,Mac) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+
+Player connection [8518496512] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8518496512] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 3
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.4.2f1 (7a4c1aeef971)
+[Subsystems] Discovering subsystems at path /Applications/Unity/Hub/Editor/6000.4.2f1-arm64/Unity.app/Contents/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /Users/denzelmabilangan/Development/TU/Unity Driving Sim/Assets
+Forcing GfxDevice: Metal
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+ preferred device: Apple M3 (high power)
+Metal devices available: 1
+0: Apple M3 (high power)
+Using device Apple M3 (high power)
+Initializing Metal device caps: Apple M3
+Mac GPU Family: 2
+Apple GPU Family: 9
+MSL Version: 3.0
+Has Float MSAA: 1
+Has Float Filtering: 1
+ReadWrite Texture Tier: 2
+Initialize mono
+Mono path[0] = '/Applications/Unity/Hub/Editor/6000.4.2f1-arm64/Unity.app/Contents/Resources/Scripting/Managed'
+Mono path[1] = '/Applications/Unity/Hub/Editor/6000.4.2f1-arm64/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/lib/mono/unityjit-macos'
+Mono config path = '/Applications/Unity/Hub/Editor/6000.4.2f1-arm64/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56934
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /Applications/Unity/Hub/Editor/6000.4.2f1-arm64/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Registered in 0.002209 seconds.
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-denzelmabilangan"
+[Licensing::IpcConnector] LicenseClient-denzelmabilangan channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-denzelmabilangan-6000.4.2" at "2026-05-01T19:57:16.529244Z"
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.681 seconds
+Domain Reload Profiling: 1443ms
+	BeginReloadAssembly (171ms)
+	RebuildCommonClasses (63ms)
+	RebuildNativeTypeToScriptingClass (23ms)
+	initialDomainReloadingComplete (99ms)
+	LoadAllAssembliesAndSetupDomain (403ms)
+		LoadAssemblies (170ms)
+		AnalyzeDomain (388ms)
+			TypeCache.Refresh (385ms)
+				TypeCache.ScanAssembly (354ms)
+	FinalizeReload (683ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (73ms)
+			BeforeProcessingInitializeOnLoad (159ms)
+			ProcessInitializeOnLoadAttributes (186ms)
+			ProcessInitializeOnLoadMethodAttributes (135ms)
+[CoreBusinessMetrics] Unexpected thread when updating session info.
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              fca5d1822ccb4c1ea5d8833fcb3e3469
+  Correlation Id:          ffc5764aef85519b5a7e4b2b530144e4
+  External correlation Id: 4861127974853921171
+  Machine Id:              4Y+dVmPQ6dohK+a+4E6lqoWVkK8=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-denzelmabilangan-6000.4.2" (connect: 0.00s, validation: 0.00s, handshake: 1.66s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-denzelmabilangan-6000.4.2-notifications" at "2026-05-01T19:57:18.191509Z"
+[Licensing::Module] Licensing Background thread has ended after 3.35s
+[Licensing::Module] Licensing is initialized (took 0.74s).
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 2474024645733-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.604 seconds
+Domain Reload Profiling: 1712ms
+	BeginReloadAssembly (934ms)
+		DisableScriptedObjects (7ms)
+		CreateAndSetChildDomain (49ms)
+	RebuildCommonClasses (70ms)
+	RebuildNativeTypeToScriptingClass (27ms)
+	initialDomainReloadingComplete (43ms)
+	LoadAllAssembliesAndSetupDomain (33ms)
+		LoadAssemblies (87ms)
+		AnalyzeDomain (17ms)
+			TypeCache.Refresh (13ms)
+				TypeCache.ScanAssembly (3ms)
+	FinalizeReload (606ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (162ms)
+			ProcessInitializeOnLoadAttributes (142ms)
+			ProcessInitializeOnLoadMethodAttributes (74ms)
+		AwakeInstancesAfterBackupRestoration (4ms)
+Launching external process: /Applications/Unity/Hub/Editor/6000.4.2f1-arm64/Unity.app/Contents/Helpers/UnityShaderCompiler
+Launched and connected shader compiler UnityShaderCompiler after 0.11 seconds
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 69 unused Assets / (24.2 KB). Loaded Objects now: 668.
+Memory consumption went from 60.7 MB to 60.7 MB.
+Total: 11.116083 ms (FindLiveObjects: 0.075625 ms CreateObjectMapping: 0.010334 ms MarkObjects: 10.817416 ms  DeleteObjects: 0.211333 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 57293.864124 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Vehicle_Bus_color02.mat
+  importAddress: Guid(1ff3955181d667949a055e4e15ec3e8a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Vehicle_Bus_color02.mat using Guid(1ff3955181d667949a055e4e15ec3e8a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '776d340359122d158d0bc6b9182fe48a') in 0.2471805 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e2aa660619385cda2e3c4920e6d3798c DependenciesID=537197beefe455bee51db7e8db445b19 StaticDependenciesID=0700f1f20bfd303fd310d5c27b41b74f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000089 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Props_TrafficProps.mat
+  importAddress: Guid(0ea03c6aa98d5224cb797d69c8ef34ca) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Props_TrafficProps.mat using Guid(0ea03c6aa98d5224cb797d69c8ef34ca) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b7aeed73732b135d1dbfa5a4d3e9ca6c') in 0.012253458 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b1961d3805a6caea70feca037cb3eb07 DependenciesID=3aaf76aa3e4579964aa475a9c7af1441 StaticDependenciesID=c66b3205804e58f395677d6f73c2fcdc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000091 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Building Sky_small_color02.mat
+  importAddress: Guid(c16376cb5b7e25b429aa618d4386f4ea) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Building Sky_small_color02.mat using Guid(c16376cb5b7e25b429aa618d4386f4ea) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c9ad768dfb4067b84ed07a3c493d91c1') in 0.004779875 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aab3a0f9d7c26eae0c008defc8226517 DependenciesID=446581405e7fcc2619012d2a373d41b8 StaticDependenciesID=4b0a1d05a6accb95ce5a5034f9396427 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000439 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Demo/SimplePoly City - Low Poly Assets_Demo Scene.unity
+  importAddress: Guid(7e6d3f4e5d896154ab4438845532ac3e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Demo/SimplePoly City - Low Poly Assets_Demo Scene.unity using Guid(7e6d3f4e5d896154ab4438845532ac3e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd6a60de97077da94e39eb563be339268') in 0.052225666 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=49881f068de5a3545cab35eaf165e65e DependenciesID=a98cc4cb50c7724dcd29676364d55743 StaticDependenciesID=8eb4c9ccbd4d6cf1d6fc185f72c6a5a5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000176 seconds.
+  path: Assets/PROMETEO - Car Controller/Meshes/Prometheus - Collider.fbx
+  importAddress: Guid(8ef3dc744ab293d4ea87fd4c59a15afd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/PROMETEO - Car Controller/Meshes/Prometheus - Collider.fbx using Guid(8ef3dc744ab293d4ea87fd4c59a15afd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1422e4974268c28c4462fef2da382f88') in 0.095215 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b6e0dfe5a0489ff48c72f46c55c9f842 DependenciesID=2954e7a7b759b42f911c13a4930aac7f StaticDependenciesID=4f75aacd2b7bad9fea0b0524012f9b36 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000559 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Building_Books Shop.fbx
+  importAddress: Guid(2c2dcc3c02224de46b4813f3110dca1f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Building_Books Shop.fbx using Guid(2c2dcc3c02224de46b4813f3110dca1f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '097c95b372004acd8a298889b0a1533d') in 0.022698083 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8fab13d814d687e207f106e6b00065b6 DependenciesID=bc6f76e618a6665fa66a8b94f4e463bf StaticDependenciesID=90cdf5236eac41f1c18f8a1acd5c5eea 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000084 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Building Sky_small_color01.fbx
+  importAddress: Guid(47a83e21f77098142be8ace3346172ed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Building Sky_small_color01.fbx using Guid(47a83e21f77098142be8ace3346172ed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c56ff613d2f100b631bddcf50d2a6089') in 0.018397708 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fb226f11145ef2e1271d87cda93dab3e DependenciesID=2e69f1e1f061bcd30bf3ffb6af6ef4f3 StaticDependenciesID=c178ee65c0f3cda3fc14a71cbd66be3e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000078 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Building_Bakery.fbx
+  importAddress: Guid(ea9803764c3c1e74b83f6dda1cfa0885) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Building_Bakery.fbx using Guid(ea9803764c3c1e74b83f6dda1cfa0885) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7daacccd91b9223fba3b7d59b21196f0') in 0.017314333 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c6ad2ee035cd9e3e9e9ad5bc3b0cfca3 DependenciesID=755c4a5bbdf2f347142fac05ab16ced6 StaticDependenciesID=e9310ccd2a93818e905aefa889373664 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000359 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Vehicle_Car_color03.mat
+  importAddress: Guid(37608e6988151a248951cdd1a93a59c5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Vehicle_Car_color03.mat using Guid(37608e6988151a248951cdd1a93a59c5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1f7f36a65f4d8dfbc166c02eb94b6b0f') in 0.004439833 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fe66750ea3e5ab732e5271ce07126d63 DependenciesID=151a7af7d69531abb2dc97129d4b09fa StaticDependenciesID=bfc196b7cc4f4ea2fcb66899f43cae39 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000800 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Vehicle_Pick up Truck_color02.mat
+  importAddress: Guid(94d51beb0fcd7044885fa789ac899eb1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Vehicle_Pick up Truck_color02.mat using Guid(94d51beb0fcd7044885fa789ac899eb1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a373765be4644d7a92560154c612d3a8') in 0.00732475 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0e18ee5106846d6c9d5e3320bf0f8bc6 DependenciesID=676cf2fc24ba883a20f8f65793d2cf30 StaticDependenciesID=f6442f658d8141a75bc64c5ed373f487 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000139 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Building_Fast Food.mat
+  importAddress: Guid(0c04fafcb420315419fdbbeb0fb78464) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Building_Fast Food.mat using Guid(0c04fafcb420315419fdbbeb0fb78464) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e90079a663c513f19660642a49f05075') in 0.006443541 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ecdab2fda47e7fa705e521f1aeadb91a DependenciesID=64c090f76ae1b66f81bf3be9e5375a35 StaticDependenciesID=b567849aab2d919e3e5bbc6b9e630d8c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000208 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Building_Restaurant.mat
+  importAddress: Guid(583621a2a9afaee4c93548c5ac08d4e3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Building_Restaurant.mat using Guid(583621a2a9afaee4c93548c5ac08d4e3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8e23a83a22588f04a21e09ea874fc186') in 0.006547333 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=36bb991595050eadb2049f5a26f79520 DependenciesID=4489134914c79bcb852689b5a21cb4b7 StaticDependenciesID=e439ae6472fc2587497928630515b1ce 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000601 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Building_Coffee Shop.fbx
+  importAddress: Guid(a120bc9095fe23d458dc299a94dc00a8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Building_Coffee Shop.fbx using Guid(a120bc9095fe23d458dc299a94dc00a8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '47c85585477a327d06ce34665066749d') in 0.015367917 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7513a27537a99777e3be7b9a4f2f8767 DependenciesID=19bd5c9570b62a41b1e8b1f6b4618e26 StaticDependenciesID=dfff603dd0d3d3b7cf41158a4d1b2f7f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000658 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Building_House_01_color03.mat
+  importAddress: Guid(b6d73c7816cc2914d8f49ccc54d19714) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Building_House_01_color03.mat using Guid(b6d73c7816cc2914d8f49ccc54d19714) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '37fec9eda23c0db3833a4be74bb71966') in 0.005604459 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ffaa5811598ddb11b2b1ac1257ec7df9 DependenciesID=c5fd868077ea1cfe66f6b07b0325eed6 StaticDependenciesID=cafa7fa0f460e1f0ebddd528f7ee5af5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000178 seconds.
+  path: Assets/PROMETEO - Car Controller/Scripts/PrometeoTouchInput.cs
+  importAddress: Guid(4b7408ad19eb3ad44a35af48d0d2294b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/PROMETEO - Car Controller/Scripts/PrometeoTouchInput.cs using Guid(4b7408ad19eb3ad44a35af48d0d2294b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a1007b816cc55597626a91ea1059dc84') in 0.005567625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e3da3b9d7ada713d036405a3d8f33e8b DependenciesID=a2194e2f4ba50327278bfb835f2599a1 StaticDependenciesID=1b96b554d623ba65a5674040ee843ee6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000608 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Building_Clothing.mat
+  importAddress: Guid(906011f6bacf9c9479526c7df3eacc75) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Building_Clothing.mat using Guid(906011f6bacf9c9479526c7df3eacc75) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5ab774d67a72c3020395a2243d45e38c') in 0.006420208 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f8e4afbc76597c2511ce85dce721d00c DependenciesID=ebe4c80b5afa473fd08919298c46e6e0 StaticDependenciesID=cd319540b92a5080b6aacf8ccbfc9fdf 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000188 seconds.
+  path: Assets/Scene/ReflectionProbe-0.exr
+  importAddress: Guid(903e2dd26760d894eb5bfd4ce28d754d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scene/ReflectionProbe-0.exr using Guid(903e2dd26760d894eb5bfd4ce28d754d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6855cbd509992608cbd555b2283e6285') in 0.044669375 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fe31f9ad6ebbcc55df73c8af5fdd878d DependenciesID=9b20e6cb535072f09fcaf0546a41ba7b StaticDependenciesID=6f41cdcdccd6f6c265e7c534d2321a16 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000884 seconds.
+  path: Assets/PROMETEO - Car Controller/Materials/PCC_Col_Mat.mat
+  importAddress: Guid(2d997c6d92b71154e8dee74617594aea) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/PROMETEO - Car Controller/Materials/PCC_Col_Mat.mat using Guid(2d997c6d92b71154e8dee74617594aea) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '85ba8f1817e40f406553a15eaccd6d76') in 0.321595375 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=45062928fd62d2a6d60a7b1b056994fc DependenciesID=b8bbb21ebff3de9a7a61c6528cc866bb StaticDependenciesID=a7cadb1c14c7c3a92ec6dd88e2873a3c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000586 seconds.
+  path: Assets/PROMETEO - Car Controller/Meshes/Prometheus.fbx
+  importAddress: Guid(2c403376ef1fe604d8de45d141d39b07) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/PROMETEO - Car Controller/Meshes/Prometheus.fbx using Guid(2c403376ef1fe604d8de45d141d39b07) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '56b095cdabf0e81012f7489ceb72c4f3') in 0.025391291 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=de5159b0abcaa80c7adaaeceb97e110d DependenciesID=871ef34318b18dfd0e9402c527f566b3 StaticDependenciesID=fa7e839088efc5570972a50ce6e129bc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 29
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000302 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Props_Traffic Signal_small.fbx
+  importAddress: Guid(fbe896a67df88784abb1f38733468a13) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Props_Traffic Signal_small.fbx using Guid(fbe896a67df88784abb1f38733468a13) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fd4916f50ef22a061302d96b80154536') in 0.017057375 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=14ad211be37800f20e89eb58a4e29e47 DependenciesID=178a5c05f40470247a33915cc829556c StaticDependenciesID=7e34598806fb64d46534f2aacc9e94ae 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000363 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Building_Music Store.fbx
+  importAddress: Guid(e6c7be1b4691ca441abe64159118907b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Building_Music Store.fbx using Guid(e6c7be1b4691ca441abe64159118907b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a689f7a70f9e3fe4bcaea04c492abf70') in 0.019993083 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eb9bc52ca95a15269ec6870a1aa72636 DependenciesID=372c5bb05cb4cc24ddfffb571a7922ea StaticDependenciesID=692debfdd3fda3c4e83ce73b6a385d01 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000895 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Building_Shoes Shop.fbx
+  importAddress: Guid(27c09c8008c0ada409e024a1dc2186c0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Building_Shoes Shop.fbx using Guid(27c09c8008c0ada409e024a1dc2186c0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e911081a19e8e910845e5fa611a200e2') in 0.032177459 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e2eb52f245dc51d8f3624aa052844e89 DependenciesID=760cb354198c830d6438f040dd9965ab StaticDependenciesID=d9daf459d72f2f7f9279b91943997435 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000359 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Natures_Rock_Big.fbx
+  importAddress: Guid(9af6d300c4b48bb4ebe9539c44d73f0c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Natures_Rock_Big.fbx using Guid(9af6d300c4b48bb4ebe9539c44d73f0c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '81fed82d19757bbc3a60841ef7e00550') in 0.023657333 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=03ed05ab5e93270d4c5ce7bfe364b050 DependenciesID=364de144c14b5b9cc7d8a4fded826722 StaticDependenciesID=1d9d7d1487a65e98562670ba520ca4f1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000469 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Props_BillBoard_large.fbx
+  importAddress: Guid(3b11d86015e5ec34498b9a3d432bd029) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Props_BillBoard_large.fbx using Guid(3b11d86015e5ec34498b9a3d432bd029) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '69e3054dc27f1988cdb3d53dbe83c97b') in 0.02177275 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c45a7ea4e2ddec6016ef2e2eef573b87 DependenciesID=37d7b647bd5a4bd1943138bd88a66114 StaticDependenciesID=a0caac36b2c0d3e246a43d446e92e8a8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000103 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Natures_Big Tree.fbx
+  importAddress: Guid(b8b93a0c79396d54ea72d1eecb7bf246) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Natures_Big Tree.fbx using Guid(b8b93a0c79396d54ea72d1eecb7bf246) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c994f7f59b8c0e313f3582616e812a24') in 0.023857917 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f774af9b8199623f789cf0f627a09c3f DependenciesID=1c401703bc0b0a9936700fef71c0539d StaticDependenciesID=46fe7b7c04325570ded061470e7410de 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000184 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Natures_Grass Tile.fbx
+  importAddress: Guid(fbb8756519c039b4f804c77c5e3293f9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Natures_Grass Tile.fbx using Guid(fbb8756519c039b4f804c77c5e3293f9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '662aaffab26d4f200d073c5f93361b6b') in 0.017021166 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e4d16863dd692ec22d28ad7352b1ab20 DependenciesID=fc4804e144ace9f05670462b041773c8 StaticDependenciesID=8b4fed3f6520baa4bfebb854ab9d4c93 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000267 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Props_Traffic Control Barrier Fence.fbx
+  importAddress: Guid(fa854a4fa7fb0b04a93f71178fcc44a7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Props_Traffic Control Barrier Fence.fbx using Guid(fa854a4fa7fb0b04a93f71178fcc44a7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd43221e48c0eb3fbbec13a811f56e02d') in 0.0147935 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5d82decd85a938cda1745db517469ea1 DependenciesID=aadd2fe9ca99e57f79047954da3d8278 StaticDependenciesID=d07fc47c8b52c1b76b331dbc2e9b4f7a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000086 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Natures_Bush_02.fbx
+  importAddress: Guid(f65d01a310db1b74582d89cdcb63fe4b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Natures_Bush_02.fbx using Guid(f65d01a310db1b74582d89cdcb63fe4b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0002fa0c4d6e72164f9541755c4b8d50') in 0.020184959 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=db3dfcc95907cefa6f8d351ffd6b6f47 DependenciesID=841ae385fb76a2f76c7106a92648a5c3 StaticDependenciesID=1089c574b90782eb51cb3777060105ed 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Props_Bus Stop.fbx
+  importAddress: Guid(9e6e51a480e2d6f43878a5d789bd8704) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Props_Bus Stop.fbx using Guid(9e6e51a480e2d6f43878a5d789bd8704) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9551467d1fa6968adf17be45a0ae8d32') in 0.020273334 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=32b0a605756a189719a8fe89ed455909 DependenciesID=25c272064d5df7de7ca3622e148106af StaticDependenciesID=61494b389d47c351075d32f2e1dd43db 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000103 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Props_Roof_prop.fbx
+  importAddress: Guid(46c5f3202ef79174c9c96903bbae627a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Props_Roof_prop.fbx using Guid(46c5f3202ef79174c9c96903bbae627a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c224cd644daccc0e45c311c1d4b74dd4') in 0.019636625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b19b46eafdbc35546e7d539ca48200bf DependenciesID=6635c10e252e2f8ea74623c1a14ce6ab StaticDependenciesID=0f089e95ff09b4588444f2698cb56d11 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001437 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Props_Bench_2.fbx
+  importAddress: Guid(fb901750ec5d32f46ad8179f6fb99b8a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Props_Bench_2.fbx using Guid(fb901750ec5d32f46ad8179f6fb99b8a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'cad36cfa04ed7bc5d4f66f1abf376474') in 0.022755917 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b4a52878760d32b9cce66bded8165105 DependenciesID=031f28bf20deb4f11afd2226701961df StaticDependenciesID=06f5392eb92fd7e38521306f2becfae0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001988 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Natures_House Floor.fbx
+  importAddress: Guid(c7327ddbb4f55824eb37461c53fdd55d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Natures_House Floor.fbx using Guid(c7327ddbb4f55824eb37461c53fdd55d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ba9ee73ddcab3f28b45ccff1c874b340') in 0.018897958 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e068655305e2cf7b09a018c868c11d7 DependenciesID=dac9ff63f6a076433a833568b92f216d StaticDependenciesID=b4d025e3680f95dd6f160c77a2babbe4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000190 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Building_Residential_color01.fbx
+  importAddress: Guid(42f28010e67310c4c9ea88fbc4084fc6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Building_Residential_color01.fbx using Guid(42f28010e67310c4c9ea88fbc4084fc6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '413e2ac3a6c6d7c35431ea8886d316e0') in 0.01728975 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4e26d924a5d997030f9eccbc9280e9c2 DependenciesID=4233863f59c015f9f0fa857a4b73194a StaticDependenciesID=a9a79140a0de990a736d95139a4353d5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000256 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Props_Traffic cone.fbx
+  importAddress: Guid(85d54012e6db84f428646fd470b7a555) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Props_Traffic cone.fbx using Guid(85d54012e6db84f428646fd470b7a555) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9cf2e91d381bf58b6d76bb40e5a1c5a7') in 0.01878225 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7cc0d18e99b6f8143ccd4a113520ad42 DependenciesID=c40a9e60126606562dfc60f12099cda9 StaticDependenciesID=57dc1719b8c535f186b484da5e7b9c1e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000736 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Building_Gift Shop.fbx
+  importAddress: Guid(4a3db8768f20288458711d0f979974bd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Building_Gift Shop.fbx using Guid(4a3db8768f20288458711d0f979974bd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e9fa3c14dedaaadbe746b59f3b9a8eda') in 0.018471791 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=14291adb5fac66b625b4190ef07574e1 DependenciesID=dc3b9d1f1ea5212a24c6d04515585edd StaticDependenciesID=688e0e520ba454663973ce19acfbd102 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000467 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Props_Windmill.fbx
+  importAddress: Guid(2605c818ea0c2df4092b898402e71aae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Props_Windmill.fbx using Guid(2605c818ea0c2df4092b898402e71aae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9161c07af1184c64b342aa3b96b26f54') in 0.020597042 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4283e5d38c9c34909026b2d25a13c191 DependenciesID=1f269c06f1870bd1910407b8387f8a86 StaticDependenciesID=441834ba67489a33597027970de5e94d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000498 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Road Concrete Tile.fbx
+  importAddress: Guid(61c90ccd67ff728469bdcf9849269ad6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Road Concrete Tile.fbx using Guid(61c90ccd67ff728469bdcf9849269ad6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'be26fc701fbb2d3339af9f6ed0aef1ac') in 0.016739625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0d88a068ff7df5713d4cf9855d334c7f DependenciesID=70539a6d875934947b3320fd4c54b18c StaticDependenciesID=b1c66c5961664e41a992f7780d1cf00e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000090 seconds.
+  path: Assets/PROMETEO - Car Controller/Fonts/Teko-Bold.ttf
+  importAddress: Guid(eda16a574f5cf654b832867016f588f6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/PROMETEO - Car Controller/Fonts/Teko-Bold.ttf using Guid(eda16a574f5cf654b832867016f588f6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bd2e2abb0d143cc68a476c91502fc40e') in 0.0330065 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6b9b295c38186ec12c5eb9bd2fa84190 DependenciesID=b573ad8df268d28a46988e254a8c8789 StaticDependenciesID=bf42794460d95549b3f35b05b5d54629 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000466 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Building_Gift Shop.mat
+  importAddress: Guid(bf630e064503ad541ab39df076952029) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Building_Gift Shop.mat using Guid(bf630e064503ad541ab39df076952029) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bec171428d324ce3cd6a5c4da5ffbdc3') in 0.011770541 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3d3b6accb1eb90193cd5d73edb823052 DependenciesID=a4c6084978dc489d069305341d6f0915 StaticDependenciesID=bc7c5d0b0adac2c8920691f8ce95dbb4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.003299 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Props_Traffic Sign_stop.fbx
+  importAddress: Guid(ffcc7ab27000f2a4dbcc4ff9f0526b4d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Props_Traffic Sign_stop.fbx using Guid(ffcc7ab27000f2a4dbcc4ff9f0526b4d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1a3a363a9b2fc9539d37a1a096c7c61f') in 0.0286695 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dce2d9098e5261d5ae12e091d9720f2a DependenciesID=9260d08810f9bd7c125c5e713cc8b789 StaticDependenciesID=2e2cac6f82ec92dd8492f8d46b460b83 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000070 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Props_BillBoard_large.mat
+  importAddress: Guid(f75e227920ccbc54a86b0f655ddc5b69) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Props_BillBoard_large.mat using Guid(f75e227920ccbc54a86b0f655ddc5b69) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ac72a01a2266abaa825c51559834432a') in 0.0104295 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0850bc0f020f0c929ae197277236a934 DependenciesID=ccf92f8598dd6ec32715db0ba8251ca7 StaticDependenciesID=c90847b52ef1d0866a49b47f33b0a58b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001826 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Building_Gas Station.fbx
+  importAddress: Guid(25449c1a4c4ca004ead70b6c0889695b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Building_Gas Station.fbx using Guid(25449c1a4c4ca004ead70b6c0889695b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c11696948350fd83fd04e627f90bd3bc') in 0.021754459 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1c21ddf7357c697a11733396b4071bc5 DependenciesID=f7728033e5cbacabc262b23c4d1dfab4 StaticDependenciesID=2702678efe6eb199c2e22bbecbd8c873 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000371 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Vehicle_Taxi.fbx
+  importAddress: Guid(a7419a75ac6929e48842c0470aa44718) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Vehicle_Taxi.fbx using Guid(a7419a75ac6929e48842c0470aa44718) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'dacf707872794cea8702b23f75d3e9cf') in 0.018042417 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dafaadaa6b4f00a1cf3d8a2056b5af43 DependenciesID=0b67b50cf592c3ac9648f4f87f7a69b1 StaticDependenciesID=ecab1701befda5363cb86fc189da0164 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000768 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Vehicle_Police Car_separate.fbx
+  importAddress: Guid(9cfaa27d2ed0cb5489d16d0b33a850bb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Vehicle_Police Car_separate.fbx using Guid(9cfaa27d2ed0cb5489d16d0b33a850bb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '583e509c79ed88af29ad30a0975134d2') in 0.025705375 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2da0307ff3f510af847d01563bf47fce DependenciesID=4ac60dc012872529f09d1e826a1f1f1a StaticDependenciesID=4b8e30bc4db4bcdc2bf8630c57ef67db 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 31
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000299 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Road Corner_02.fbx
+  importAddress: Guid(b38a4b1b87a3b81429916ae40f4a3f6f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Road Corner_02.fbx using Guid(b38a4b1b87a3b81429916ae40f4a3f6f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8551bd7a180c7999b288387eb2a00304') in 0.016216625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e736166ed1b0bf614b6cab9b0369e2c9 DependenciesID=be9a1b5fc6be3b35c932228344642580 StaticDependenciesID=235ffc85f1bb743f702b256e1fcd5460 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000078 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Road Tile.fbx
+  importAddress: Guid(7b654bd76adcefd44b4799d4290822fb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Road Tile.fbx using Guid(7b654bd76adcefd44b4799d4290822fb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '71652160952f60f9a930dde336b6e284') in 0.011781083 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6c8080a65e1184449821c55fbe1f322b DependenciesID=a8d088ed48e87d453eaeba267063b2db StaticDependenciesID=90ed0be7730ef45aa7d34aa45a517ff6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000172 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Road Lane_01.fbx
+  importAddress: Guid(e3c71c50de390ec4190b877211ba0717) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Road Lane_01.fbx using Guid(e3c71c50de390ec4190b877211ba0717) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '93c82f68817256e3c2b55f88577ca19d') in 0.013224 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=acba0af8112058f7a60ff156fe7360df DependenciesID=e7fa8e02e4b9fb8663ef6b860811e21c StaticDependenciesID=eec5b37cf6089d3b320fe45029766479 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001353 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Vehicle_Pick up Truck.fbx
+  importAddress: Guid(6780ac7fd67c9ab43aebe63ff3fb60aa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Vehicle_Pick up Truck.fbx using Guid(6780ac7fd67c9ab43aebe63ff3fb60aa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '61d9a410801a7b7c41bf0f71484a7789') in 0.01290125 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=26c27093bfffff65babe7209bb2b1c12 DependenciesID=f2c5eaed37a9c34d44a537d09273c6c6 StaticDependenciesID=fa2ec213e07e3a519a38c3c336323799 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000087 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Building_Coffee Shop.png
+  importAddress: Guid(939ea9febbadb6e4c906dcd31ca81e78) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Building_Coffee Shop.png using Guid(939ea9febbadb6e4c906dcd31ca81e78) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a5649c5d3100492add902f2f953279db') in 0.02169525 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=de1883d8d987e895d901949ab72870a5 DependenciesID=e94698e81c5d90a4817e4a1095786379 StaticDependenciesID=b5ed820628f92b066c34e3f0a52815bb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000254 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Road T_Intersection_01.fbx
+  importAddress: Guid(4026b0b37aa0fed4d95ed976da00e63f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Road T_Intersection_01.fbx using Guid(4026b0b37aa0fed4d95ed976da00e63f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '94b35234d485a7762ba7f150e8300ae6') in 0.014613333 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=83bdbc891012818b7a61edf590e68264 DependenciesID=1aa128ca16da81dde1f90476f48fbf80 StaticDependenciesID=480d2693be4484aca158e4543a6193ee 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001396 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Vehicle_Truck.fbx
+  importAddress: Guid(0f8edee900fd5e74bb318fbd330392e4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Vehicle_Truck.fbx using Guid(0f8edee900fd5e74bb318fbd330392e4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '194ce0175c609249c9bb396b026f25aa') in 0.015012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=29d4cbde1fb4a489013d15e699843c2f DependenciesID=4c7c3d18953a5e043f3fcfcb456c4063 StaticDependenciesID=a0021eaee1ba9e1daa21bcd75b6a8092 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000237 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Building_Drug Store.png
+  importAddress: Guid(a2ca9c84c117c3e4d9779bfccd3e1b4e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Building_Drug Store.png using Guid(a2ca9c84c117c3e4d9779bfccd3e1b4e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9257d34f05ba115b30f499530e650613') in 0.008648458 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=52f32d468b4bc985bc83cfb2cdc7ee3f DependenciesID=a1102b41b7df224408d830d35aa476b9 StaticDependenciesID=eb1a4e8443464d117a597774d1db5bba 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000260 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Vehicle_Police Car.fbx
+  importAddress: Guid(c89ff10cad1be9a4e83cf49bf466e148) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Vehicle_Police Car.fbx using Guid(c89ff10cad1be9a4e83cf49bf466e148) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ccd2c07d9932e42b528047bb03062c7a') in 0.020603625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9157bab1a7d34c56626ea555bf5161ed DependenciesID=a2c5219833b3664a1ddc3fafe78fad73 StaticDependenciesID=677296651a8d72c716a877d4877634b8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000730 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Road Intersection_01.fbx
+  importAddress: Guid(dd3c656fc0e01f746b07825c92b09beb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Road Intersection_01.fbx using Guid(dd3c656fc0e01f746b07825c92b09beb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9b720578df4b2236a6b0388601ca9436') in 0.012511375 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a0f6df064ca788fa10f6272e48cca88e DependenciesID=3c73b4e24ac418535d9c471633756180 StaticDependenciesID=56206a2abef7b71825ca47782abc6d74 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000164 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Building Sky_small_color03.png
+  importAddress: Guid(0bfefad86ca42384bad95b74e07c5e68) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Building Sky_small_color03.png using Guid(0bfefad86ca42384bad95b74e07c5e68) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bbef912c5c336f192ab0841383272720') in 0.011733833 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=68a465cb038e6e3a4d00132117df689b DependenciesID=121755bae022dde6a10dcb90e930292c StaticDependenciesID=41c9331ce7caae8855556f88b53ef6af 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000129 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Vehicle_Container_separate.fbx
+  importAddress: Guid(5e76bd7f638b280469d7653f47693abd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Vehicle_Container_separate.fbx using Guid(5e76bd7f638b280469d7653f47693abd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a321a4eb5d93acf6a047b2b48c056a6a') in 0.024361292 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d804b57858f3a32809c3b9e93e5cd92d DependenciesID=cbf5b041c404b9e24e257a0faeb7b6d8 StaticDependenciesID=7a6f2f91b8c85ce1052eca99409c12d2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 41
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000617 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Road Lane_02.fbx
+  importAddress: Guid(11b7c9a58a603e74caec54e139efb58d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Road Lane_02.fbx using Guid(11b7c9a58a603e74caec54e139efb58d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '92cce278d70f083613fc0d4f5cf272c8') in 0.015117834 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1e74baace0ac96e373073882b2b7b72c DependenciesID=738034ea92842e85a358bae551c372ad StaticDependenciesID=1a22aca7f021d12b8e556f94f4d77415 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000409 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Road Sidewalk.fbx
+  importAddress: Guid(be6b47deae1839141b5dea85228cfa3e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Road Sidewalk.fbx using Guid(be6b47deae1839141b5dea85228cfa3e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '07dd24967c967312bdbe3ffd5e2f01dd') in 0.021532625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=47448f15ec95f09251a01cd8aebb149a DependenciesID=224c85bddf706eafe925d29e30428bfa StaticDependenciesID=996e5ef7c584a5e239eb93ebcf5f8ea2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000753 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Building Sky_small_color02.png
+  importAddress: Guid(81c454060dd1fd74d9e2b2e1ca3d0a58) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Building Sky_small_color02.png using Guid(81c454060dd1fd74d9e2b2e1ca3d0a58) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c50b019b53079dac930efd2c9b3297cf') in 0.010262167 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b4b2804a35f95a3f9d1bf10fe2e1e195 DependenciesID=cef164ac011fa2c4995e78151f7338c4 StaticDependenciesID=51d3909c30c9f69f7ef112aa56840597 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000195 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Building_Chicken Shop.png
+  importAddress: Guid(b648d0554709c6c4e9269e311432c5d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Building_Chicken Shop.png using Guid(b648d0554709c6c4e9269e311432c5d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '78186393fbdc4af823d478eaa8ff6484') in 0.012768417 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=50108fe3b9f9cf4bf57dc9b4fd2a2929 DependenciesID=88f4f36a826508b2528d35e52bf6e3a7 StaticDependenciesID=30419d92bf5230bfcc3a749ca91632c4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000544 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Road Intersection_02.fbx
+  importAddress: Guid(e99a120d866554343b007e93ab80eb6a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Road Intersection_02.fbx using Guid(e99a120d866554343b007e93ab80eb6a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c73ef8ab4ee20cb00768404d428ee131') in 0.018042583 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=087e908aa53bdf7186b14a05587daa3a DependenciesID=5ea3613ef697f5e842fff4c6db12ccb1 StaticDependenciesID=04abd9b7bebba7fff111fb0fc47d75f5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000401 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Vehicle_Taxi.mat
+  importAddress: Guid(24c20333a6b79874298a79151051f9fa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Vehicle_Taxi.mat using Guid(24c20333a6b79874298a79151051f9fa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c898a096fc58b13335c1e71ef1dfe617') in 0.006475458 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1e9d10ff2e4bc459c87e091e79307089 DependenciesID=d355d40c7b39d1301384385bfe44c952 StaticDependenciesID=fe5f36ca4df11b0e5c46f398476c0dd8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000413 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Vehicle_Pick up Truck_color03.mat
+  importAddress: Guid(f3d0a94161d16b9449517d5d8f357098) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Vehicle_Pick up Truck_color03.mat using Guid(f3d0a94161d16b9449517d5d8f357098) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '977e128e9ce2662e697615c87df567b9') in 0.006647708 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c07f4c57c584736f4a2af3a6c75f6eac DependenciesID=ab3cb2baf7df55caff0ec3f3e6c822a3 StaticDependenciesID=4d8f29a0a010e17fce68df3192c68852 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000277 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Building_Shoes Shop.mat
+  importAddress: Guid(25119463e811d3c4c82a0d92a6e1c561) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Building_Shoes Shop.mat using Guid(25119463e811d3c4c82a0d92a6e1c561) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3c41749783b6da213ee5288548a96e07') in 0.008464833 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d40669f8e92f5c1db4c52390f8dc24e3 DependenciesID=213960c8b76b9e154ea555156bef1821 StaticDependenciesID=70c64d9e5f72c4082d2a74e2488399d8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000099 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Props_Bench_1.fbx
+  importAddress: Guid(069faa75324807b4d99f059f6622d7c2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Props_Bench_1.fbx using Guid(069faa75324807b4d99f059f6622d7c2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'dfd7dc283f0f810c3f5932389d1fb33e') in 0.017854375 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b213664b22dcec72d4bc6c019affe0a9 DependenciesID=3412fc5fb9807ece08088a813f508810 StaticDependenciesID=69d6723ce3fd816229f9093601eb1ac9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000111 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Building_Residential_color01.mat
+  importAddress: Guid(2016355b121a1d141a5a696a5e1a3204) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Building_Residential_color01.mat using Guid(2016355b121a1d141a5a696a5e1a3204) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ada0c4a36e24379afe29399f95ac6692') in 0.009387917 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=851e0370dfa8c64e5b7ece7e0826ae08 DependenciesID=8785f269d4a5a40b73b8fac693ad3247 StaticDependenciesID=572d0b66f0e0a0aa41b7be5df06de72e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001152 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Building_House_02_color01.fbx
+  importAddress: Guid(8cb6d953267a0884288df6a274f09c40) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Building_House_02_color01.fbx using Guid(8cb6d953267a0884288df6a274f09c40) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4edc43b05336627534030b376e5ae426') in 0.018245583 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c09b939d4971539388b29d0417bbbb23 DependenciesID=aa41c119b5ac309334e8e79aa148a67d StaticDependenciesID=7f5e2c5eed5e83e408ae75f43a4b914e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000550 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Natures_Rock_small.fbx
+  importAddress: Guid(099a2df3d1c472a43907d07813eee880) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Natures_Rock_small.fbx using Guid(099a2df3d1c472a43907d07813eee880) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8223b5c85d3ada51abcdd354fbec823b') in 0.017583417 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cf29eb8c0507bc4c8e0eefce90115c28 DependenciesID=89c08ee2eb3987ee279019cc8a5ea8eb StaticDependenciesID=ab6be68503a0ac954a31e89c7eefb3dd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000869 seconds.
+  path: Assets/PROMETEO - Car Controller/Materials/PCC_ParkingZone_Mat.mat
+  importAddress: Guid(6c7e85d89b2e5e34a93e7f83facefcaa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/PROMETEO - Car Controller/Materials/PCC_ParkingZone_Mat.mat using Guid(6c7e85d89b2e5e34a93e7f83facefcaa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4dbddeb0a6b77ea35549b1e09c2d56d7') in 0.020965459 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c28f5fb67494f0dd721aa6d48d6a2a8e DependenciesID=f068cb558fdb32259b58b3b2c302f684 StaticDependenciesID=864c88e2dbd90f2c6ebcb55109a3a6cf 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000890 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Road Lane_04.fbx
+  importAddress: Guid(2397ca4030d2a7446812ad23c04c9821) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Road Lane_04.fbx using Guid(2397ca4030d2a7446812ad23c04c9821) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a01292c4698b67f4db0059ccb9239df7') in 0.018255667 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=965db752faadcc5939bfb820052c42fe DependenciesID=6403c264ea7f468290a51a083ef42f05 StaticDependenciesID=59178d4f3dd559b7140c330632115b68 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000223 seconds.
+  path: Assets/Scripts/UDPReceiver.cs
+  importAddress: Guid(6613b8a11ac224ae9abc31dfb0599cbf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/UDPReceiver.cs using Guid(6613b8a11ac224ae9abc31dfb0599cbf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c1a1dc613569a5514a1ea9ee2538e811') in 0.00342325 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d909d3ba91dfe95c022d56df6feccf5a DependenciesID=96ba7cdfe558d93462626ba3b5f5ed72 StaticDependenciesID=e0acaf4662bd84cad3c83bbc3da1d0ce 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000133 seconds.
+  path: Assets/PROMETEO - Car Controller/Sounds/TireScreech.wav
+  importAddress: Guid(f632e2ace80a32e47a2c531f64901a50) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/PROMETEO - Car Controller/Sounds/TireScreech.wav using Guid(f632e2ace80a32e47a2c531f64901a50) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7ea5086078dce5df9b68df899ef9a4a2') in 0.019656792 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f144b0cd16e05f3c91aaec1457891881 DependenciesID=fa9cdef0ba206043cc05588bf8b63119 StaticDependenciesID=7de3d0c3a26916e997650e52544ad129 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000506 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Natures_Bush_01.fbx
+  importAddress: Guid(736724502c2975348b2f19e5e99e1ec5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Natures_Bush_01.fbx using Guid(736724502c2975348b2f19e5e99e1ec5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6ccbfa60b28fb2bc722eb13bf41fa9e1') in 0.019065583 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d180030e05507be0c0b658d6dcad4bd7 DependenciesID=375535b9330c6a2d42ccdd3c9dfc2736 StaticDependenciesID=1ca91dd46d3acb291b42c76247c622de 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Ambulance.png
+  importAddress: Guid(17940d1c2e08c404aa577caf96bbaec2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Ambulance.png using Guid(17940d1c2e08c404aa577caf96bbaec2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '104392e9f502d28a63aaed7e2e776556') in 0.008806167 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=96d9a49cdd836445f8f7663052fcb95f DependenciesID=fe0a89906d282248afcaad56fe79123b StaticDependenciesID=dac586c67f28136c7c132a8a3c6c907f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001035 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Props_BillBoard_large.png
+  importAddress: Guid(28abf4ed6741ed84c9b83df6cecde508) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Props_BillBoard_large.png using Guid(28abf4ed6741ed84c9b83df6cecde508) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fa89e60526a50c8deb6f02f725b20e8d') in 0.011359166 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1562863814be312657e5ea7692280e81 DependenciesID=980cf86aee7fbce3f731c4602ad0263a StaticDependenciesID=17e4a40a2494da01b6fd043bf39f6285 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000324 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Pick up Truck_1.png
+  importAddress: Guid(d2f1fa2ac23a17e4b9038197903f57ef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Pick up Truck_1.png using Guid(d2f1fa2ac23a17e4b9038197903f57ef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e6bc97d905859c61260bbac7ac55b6a0') in 0.010628125 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4ff181b4f2c85cfa85f042e590614e76 DependenciesID=29f66b594d1a8d02af76fdea74b3eed0 StaticDependenciesID=5ccf15fd0f28d1db7bad15d8dc0add7a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000249 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Pick up Truck_3.png
+  importAddress: Guid(3dafb997416bc114c89c714676f7c788) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Pick up Truck_3.png using Guid(3dafb997416bc114c89c714676f7c788) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '73fed62d497035c8ce85729d77072218') in 0.011223542 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=28eaf9d6621d3eac785e48e5ed41e3ee DependenciesID=ededd4256dd6b0073ed3a7bb348b4c99 StaticDependenciesID=7efea57a500d24e5ee080b438ff1810e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000227 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Pick up Truck_2.png
+  importAddress: Guid(a120475b7d3ac7543b8092f9fbc3adf4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Pick up Truck_2.png using Guid(a120475b7d3ac7543b8092f9fbc3adf4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2facc17da55720e527a4b61fc968a38b') in 0.009435542 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b8bca4672d31b606437ef2c823bec1bd DependenciesID=306ce25cd9c084183ca676187f42bf15 StaticDependenciesID=c01c65ec1f8ddfea6c310caa3c3a23e8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000210 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Car_1.png
+  importAddress: Guid(f9deccdd55075124dbb0e6b5f710e0bb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Car_1.png using Guid(f9deccdd55075124dbb0e6b5f710e0bb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0bbcf52baf4ab23bdb1f4d2b625ac99d') in 0.013293625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2808e203496d8d01c04ca1ddec74ab0d DependenciesID=1bd76e3b95c0e836a614d8718c69039d StaticDependenciesID=dcac56d4bce75e458ffd079379ec7de3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000377 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_SUV_1.png
+  importAddress: Guid(5bf54643535d07b49b66329a38d342f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_SUV_1.png using Guid(5bf54643535d07b49b66329a38d342f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0ae923252faff290b741b72a50aa9199') in 0.01108425 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=64f3642b04285e910727f2d7c8e766c5 DependenciesID=4029d4811983dfb093800044af8fbaed StaticDependenciesID=0c055fc2fcf32dbd627de2643e53364b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001485 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Building_House_03_color02.png
+  importAddress: Guid(676d0d512f2b34a4a8452af3bc34a78f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Building_House_03_color02.png using Guid(676d0d512f2b34a4a8452af3bc34a78f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3d35413f361418b322202ee8399f8edc') in 0.017305417 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=865eccc9ac16e133679b0797184b33ad DependenciesID=5841890c1dabdecf0cd36b160b965867 StaticDependenciesID=a3c6b80f3f9941b0a1cda1afdecb7b06 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001878 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Building_House_04_color01.png
+  importAddress: Guid(8e78cd99b5b34a547a2ef279698e7786) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Building_House_04_color01.png using Guid(8e78cd99b5b34a547a2ef279698e7786) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4610dd1c65a05cd87643f59368d01100') in 0.011607125 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=540b466656405d72b6b2654a8ea295be DependenciesID=f89eba6071fb5a19e782971adec6286b StaticDependenciesID=0aa092ae13b609f1ddd7a536683eea12 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000284 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Truck_1.png
+  importAddress: Guid(e595569ca689c8c4ead585e8746e4fbb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Truck_1.png using Guid(e595569ca689c8c4ead585e8746e4fbb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3f677d77ff78682696b6cc844e5304bc') in 0.012286542 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0dfdcb7447013709751a7a4e1451a964 DependenciesID=6867786d3a81d74f0cc545c980792bd0 StaticDependenciesID=cf8451fd0b53f8ede9bedcd7292ece71 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001228 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Props_BillBoard_small.png
+  importAddress: Guid(8d5a4d22644d8d048bc069c218d1c411) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Props_BillBoard_small.png using Guid(8d5a4d22644d8d048bc069c218d1c411) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '49a4c77c869052820dfc89cae967b662') in 0.013753333 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=68a19b7779373ad6e29a56d8e6da6f79 DependenciesID=e9617bd3eef539d06c79634bb99bce91 StaticDependenciesID=7ced0c1377bbec541f81c2f4b6891d5f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000376 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Building_Residential_color01.png
+  importAddress: Guid(b9f7df78bf267034f9f9667336dae55a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Building_Residential_color01.png using Guid(b9f7df78bf267034f9f9667336dae55a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '80169902af1ce5ea9d60a3fd369820f6') in 0.014642375 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dfb86e694a473760a038847521fc77e4 DependenciesID=598f85afb2e508e000244cb3a1625c6b StaticDependenciesID=0e83e81f6d7546fb6be910f76ea60948 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001602 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Bus_2.png
+  importAddress: Guid(08b339068450e45418a22d95364200b6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Bus_2.png using Guid(08b339068450e45418a22d95364200b6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd692bac5a436987911e7f2745edfdef6') in 0.011806417 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2691b1f778330f9e9d5551b44b7ca455 DependenciesID=8b7762bb858606ac7120ca9ea2a417d1 StaticDependenciesID=fe37761999c039b8418da68c93175e04 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000324 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building Sky_big_color01.prefab
+  importAddress: Guid(22106dc63dce41746ad234a91af2d657) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building Sky_big_color01.prefab using Guid(22106dc63dce41746ad234a91af2d657) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b5210988e92f22413ef41d49b7d0f9bb') in 0.025149875 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=418b1b19e6b999d259c32a11def4e02c DependenciesID=ae725d9a1123870c058db7eb9d6eafdf StaticDependenciesID=48c4def9eee1c18a8d9fdfa8c0be46e3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000318 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Building_House_02_color01.png
+  importAddress: Guid(de3664eefb900b74fbdeb9a2a87c0cd9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Building_House_02_color01.png using Guid(de3664eefb900b74fbdeb9a2a87c0cd9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '801446f198a3d2d2cb6fcfb7bdc0c1b5') in 0.010165459 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=147b5723a623aae6fc45a1a7ae3d714e DependenciesID=5a26ef4d3c8a315d2eb54c20c33b2004 StaticDependenciesID=8aab5442cf418d951499777eae2a8122 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000799 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building Sky_big_color02.prefab
+  importAddress: Guid(694e1313d3f12e84aaf959ff6960ddaf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building Sky_big_color02.prefab using Guid(694e1313d3f12e84aaf959ff6960ddaf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '66d408198451cf8cabd475b38e13785c') in 0.010518458 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f196b1d2d64e0cadf3dfd051c20dfcc0 DependenciesID=019526e3e78723fff868289e62c20698 StaticDependenciesID=6a719902a94d2e06404c287e9c1ba889 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000107 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Demo/SimplePoly City - Low Poly Assets_Demo Scene/LightingData.asset
+  importAddress: Guid(81e51249bf9364e1dbdf500d7f68b939) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Demo/SimplePoly City - Low Poly Assets_Demo Scene/LightingData.asset using Guid(81e51249bf9364e1dbdf500d7f68b939) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1dc7e8c68f577597898b1bde9eacc4f5') in 0.004436 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f21eb0d9ace5f4906d26a51a947ba910 DependenciesID=2610c9a6b34c3fc56c352ec857c64594 StaticDependenciesID=4957234b9e82e0a05c00aaab788cfe27 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000880 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Building_House_04_color03.png
+  importAddress: Guid(6494dbf22a7afbd4f8724ced6070af97) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Building_House_04_color03.png using Guid(6494dbf22a7afbd4f8724ced6070af97) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f997e90db4101c052ea420de34fde943') in 0.010006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4f6ed0bead546f49adc08ced8122aeb6 DependenciesID=bbaf371f754b7c92e4479dacaa00fd59 StaticDependenciesID=fbafa1f9faad319df737480944986069 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001252 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Building_Super Market.png
+  importAddress: Guid(36aaf6a30be16934c8ba7886a9be97a5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Building_Super Market.png using Guid(36aaf6a30be16934c8ba7886a9be97a5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0127a50d268e691d05e30f6e355b574f') in 0.010252334 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=88133c90b5c7f0204ef0962ee2e3ad0e DependenciesID=3f133ac1391bf5315e9160fdd8fecff4 StaticDependenciesID=e47b46eb50ba9a2bbfc7654b3980ea49 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000847 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Car_2.png
+  importAddress: Guid(933dcb88aa52a9942ac3a39eeeb37c71) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Car_2.png using Guid(933dcb88aa52a9942ac3a39eeeb37c71) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '134a43812ffb1a6df7f17b4f082114e8') in 0.011866708 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1fd8b2f8421abad017b8b23f0aa9619c DependenciesID=e991dedb2bf19d74c89c07b42c559499 StaticDependenciesID=354d557503f9efeba83d583ecbbd8b64 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000525 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Building_House_03_color01.png
+  importAddress: Guid(22102af343715b9418233bc6460f0a8d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Building_House_03_color01.png using Guid(22102af343715b9418233bc6460f0a8d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5a370e1ba67c539a6a56b16ff6a28577') in 0.013692917 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=54e805b603bafbafb085f805c1c702ff DependenciesID=033555e7af036223bd2ae56ea784c912 StaticDependenciesID=bc91dd44f03952f3ac1a0fbffeb73b71 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000831 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Police Car.png
+  importAddress: Guid(c0aa9f00c18fd8f40babb473766f37eb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Police Car.png using Guid(c0aa9f00c18fd8f40babb473766f37eb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '23710d8e618b4356bb7dffb46cc847b8') in 0.008739958 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2829f80c9d6211fe4ba27c202b61fa39 DependenciesID=ac1a0da433481d21da1c4ef22ec70c01 StaticDependenciesID=b038223eabc212460f44d6ced6daa1b1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000191 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Container_1.png
+  importAddress: Guid(65b68621c76dea14ca7efad04a2716f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Container_1.png using Guid(65b68621c76dea14ca7efad04a2716f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '795e0927c635bfcc192b27741a039581') in 0.013891417 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1c4f1db3f325a5b81db612b78f114782 DependenciesID=cb270304964f03af6d374e671b7e6b35 StaticDependenciesID=570d0b39eb868e1e1fd3bd03bae123e1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000284 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Props_Props_01.png
+  importAddress: Guid(2e817d01da3930d47b77b96852314d63) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Props_Props_01.png using Guid(2e817d01da3930d47b77b96852314d63) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6e6ca358d4a3946b7ba03a9b11035a40') in 0.010924833 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0ba67573291473f1fd09e50df1acb50b DependenciesID=bde61888ce218aefe86f7a4a92267e47 StaticDependenciesID=2ac8e6bab8e041e691fb9fb3e8837859 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000203 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Truck_2.png
+  importAddress: Guid(b2c12c53daa560a46aa1c588f930acd9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Truck_2.png using Guid(b2c12c53daa560a46aa1c588f930acd9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ddad8dffd311815a63826bf33e7ab024') in 0.010204959 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=56d6be6ae5d88e09688a61c5093b237f DependenciesID=519de0d5193dca8441959b0bf799df53 StaticDependenciesID=34c5a8f51b7e8c3d84ada20fa73989e6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000231 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Building_Shoes Shop.png
+  importAddress: Guid(2b65a3a19e6eed944b6118802215ede0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Building_Shoes Shop.png using Guid(2b65a3a19e6eed944b6118802215ede0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a48a904ad95a2630cb6a8ae063871222') in 0.010800291 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8bc036d35ee79fe5ca648d1c4c7fd1bc DependenciesID=7a26ae06b0cedb121af20234b72f382d StaticDependenciesID=d48eae82e150fd8bbc580b74ca068339 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000085 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Container_2.png
+  importAddress: Guid(26083320078152146942aeac058c39ad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Container_2.png using Guid(26083320078152146942aeac058c39ad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6ee86caaf0d0009c8c64e3948c6d7c07') in 0.014403917 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=26537fd54f47826113a4f30a5883fb4d DependenciesID=1ea5216cc965bb73c373bed5a3ef1f56 StaticDependenciesID=d9661fe77b9f216542d4eaeae869bfee 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000665 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Building_Music Store.png
+  importAddress: Guid(c15bccaa0f3e30e4caa83edea73909bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Building_Music Store.png using Guid(c15bccaa0f3e30e4caa83edea73909bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1cd171039c91adb28ac8b71477d3ae45') in 0.01233575 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ade32adb42112ba47697129eafa27532 DependenciesID=590fda882f9e4f0e596603503318aba7 StaticDependenciesID=0f8c052d7b3c2dc14d10b4de9a1e1c2f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001105 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Props_BillBoard_medium.png
+  importAddress: Guid(6072b375808a0114394ccc42008e4d54) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Props_BillBoard_medium.png using Guid(6072b375808a0114394ccc42008e4d54) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4b4075fbb9d038fd9a8bbb181df8c1e0') in 0.011900416 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dd39051cf3defe71ba8443faafd1d395 DependenciesID=571d4b585d3c89ec54b09d08df0bf05c StaticDependenciesID=b2713730530b7584e2121ebda66bdc8a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000090 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Building_Gas Station.png
+  importAddress: Guid(f1067f42b9db674419e1ca765b447e4f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Building_Gas Station.png using Guid(f1067f42b9db674419e1ca765b447e4f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '45e72ebeb03554a04b6e34fdadd9b009') in 0.010794875 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4c0298ce1eaad46d4ff29478dfad95e7 DependenciesID=4a75871c3effbdfa3a39093e27b385d4 StaticDependenciesID=3b7b479e41c1f28d5db18eeef0c68c00 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.003882 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Vehicle_SUV_color01.mat
+  importAddress: Guid(c0172b2eebb55f74bbb355a1b1fe0557) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Vehicle_SUV_color01.mat using Guid(c0172b2eebb55f74bbb355a1b1fe0557) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '85ae61d8fe6f49c41887e4084455ff79') in 0.007308459 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8290a44ed41b7c7b1e53c16a30c80262 DependenciesID=f89fc84e91e2d8b502ce2b2f4d90728b StaticDependenciesID=85fb7d040d68b34460c743ee058116c9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000397 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Props_Roof Helipad.fbx
+  importAddress: Guid(b602d657274d2c24b88fe0f3fa83287b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Props_Roof Helipad.fbx using Guid(b602d657274d2c24b88fe0f3fa83287b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '49e76af12756ba01489a3699f7810c2d') in 0.020933958 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aa47ce23cb34f0f3248a5a7bcbac1602 DependenciesID=8cc8b1d78d16ec6b8dde9faf0725146e StaticDependenciesID=eeabee0a0af48b08643e271ee18f2d46 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000953 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Building_House_04_color02.mat
+  importAddress: Guid(5969c1f4dba612842ac19dbf345dd211) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Building_House_04_color02.mat using Guid(5969c1f4dba612842ac19dbf345dd211) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c0c0265bc77ff13eb6bbb4f9f9894eae') in 0.005765375 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cf00a7837ed7d68ae129382fb9344401 DependenciesID=3d0ec546ac7a5d1f5d272e5ed050a648 StaticDependenciesID=cfc15a296b870ea8eaf98ad3f0ef77cc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000246 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Natures_Cube Tree.fbx
+  importAddress: Guid(01f6af96e305cdf409f4be242c9178e7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Natures_Cube Tree.fbx using Guid(01f6af96e305cdf409f4be242c9178e7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7c1c31c44540d353a69260bb6b04a833') in 0.014163875 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fc33cce4623011c9557b3ac7661f014f DependenciesID=8bad65e6c8b50a92c414140d9e16fc34 StaticDependenciesID=c40025fb92e4d3cc85038aa4ce0578b7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000458 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Building_House_01_color02.png
+  importAddress: Guid(330683d110e88b7478da95a46f14a30a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Building_House_01_color02.png using Guid(330683d110e88b7478da95a46f14a30a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7dd0f799e9e0f074d2cff83f517fe9e8') in 0.011264458 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9fd1175e6253428354d1e082ff47b2ff DependenciesID=4662a3de1d941f48e3b83aba5d938ef4 StaticDependenciesID=12eb70ba186e71f4b2fb5398ebcec27d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000196 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Building_Clothing.fbx
+  importAddress: Guid(6f6936b8f5098f34ab9d2dbe641716f2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Building_Clothing.fbx using Guid(6f6936b8f5098f34ab9d2dbe641716f2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4b7675285e971b7ca8eaa5d34e7d94c1') in 0.013941959 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=acea4beca4dff733e47f574278a23bf2 DependenciesID=08b0a6e44b355ecaa1a489eb1e92e195 StaticDependenciesID=58e3c72c66f50af41bbdde1c0df0f15d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000172 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Vehicle_SUV_color03.mat
+  importAddress: Guid(66866c7f5319a2d4ab19d87f65b08692) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Vehicle_SUV_color03.mat using Guid(66866c7f5319a2d4ab19d87f65b08692) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0adcb2c1260b87b6f53eaa327223138d') in 0.008564292 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d54bda3fe70146c092617a0b16d72c71 DependenciesID=becf29b731af846c04891a9468e2334c StaticDependenciesID=47348a35a70dcd8f0ef7a1f22142318d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Building_Drug Store.fbx
+  importAddress: Guid(1860d34e1bb20454eafce0acf664508b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Building_Drug Store.fbx using Guid(1860d34e1bb20454eafce0acf664508b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bf9647569a2bb378f4d140302f9108b3') in 0.013868792 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ea99cae6bf7c9705be08feddf8f43a2f DependenciesID=ec95ee2c9e546850c4c4ffa901e6ea7a StaticDependenciesID=14c04d9fafa32e7be432a5da71d9f4bf 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000538 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Fruits  Shop.prefab
+  importAddress: Guid(931fa17f0ab17504bbfc8903e54e6a16) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Fruits  Shop.prefab using Guid(931fa17f0ab17504bbfc8903e54e6a16) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '05bc8d05cc2bd63f2959eb636ae369fd') in 0.01416575 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=09611c415ad9b72e62b4a58dca7d25c7 DependenciesID=24de568ff46d604b59dfca8e8bc8439a StaticDependenciesID=2143b06a7db923e1240ccbedef48e7cd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000095 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Natures_Pot Bush_big.fbx
+  importAddress: Guid(47c1421697edd00439084088bf4efb68) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Natures_Pot Bush_big.fbx using Guid(47c1421697edd00439084088bf4efb68) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '868d2c0b77f492c4418413743136a171') in 0.017509 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f87a3177496579406386aae990595460 DependenciesID=ffea1bcf15c8fd753913316510e05176 StaticDependenciesID=99c5c4e2a3729fea3b673a68f76c1c89 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000104 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Natures/Natures_Grass Bar.prefab
+  importAddress: Guid(c07ada992c3586e4dbf557bc4b8718cf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Natures/Natures_Grass Bar.prefab using Guid(c07ada992c3586e4dbf557bc4b8718cf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7111f47ee197ff3685082d1eaa338061') in 0.009022625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eaba004085a7b65bf18f9a8aa2bba4b9 DependenciesID=100448ef6227d0e901edb0fa09375e7a StaticDependenciesID=6dec2f575ebb6ee2b478efb1251d93f7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000331 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building Sky_small_color02.prefab
+  importAddress: Guid(cc0981408e7c8db4f9f80a57938fd5e3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building Sky_small_color02.prefab using Guid(cc0981408e7c8db4f9f80a57938fd5e3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6b9371c7c6d08d4bae1463826bfee329') in 0.009976333 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4b1ceda47a9c15e86fa8483a45437fa DependenciesID=00e57de17438a479779b7307ccc443ff StaticDependenciesID=e4ac06feb3c5ff9824c6f12b61044dd6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000408 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Gift Shop.prefab
+  importAddress: Guid(9ccda285cd5f1ce4fa00133b50ba5cbc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Gift Shop.prefab using Guid(9ccda285cd5f1ce4fa00133b50ba5cbc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '17d55de5c478d5381ee28e1e81b30c3f') in 0.011414 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e67edd9b14f0717a91f298215e396b10 DependenciesID=3f5d940ec916860cb2e42d8551faca03 StaticDependenciesID=9807b0d6ab90c1fe46eab99801694a0d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000720 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Residential_color01.prefab
+  importAddress: Guid(921b4e33443ab5943afa3c4841e74cae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Residential_color01.prefab using Guid(921b4e33443ab5943afa3c4841e74cae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f5cd8fc746f4f85fd102880cebe7cae6') in 0.009799584 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3aa334e75470e94aadd4c9dfaa390c55 DependenciesID=b85323eb9518be6eb5efad58704aa1de StaticDependenciesID=4c96e12fbb7866354d9a24372fb4d9ea 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000131 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Residential_color03.prefab
+  importAddress: Guid(0064eb002f3790247969e12119bbf9d2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Residential_color03.prefab using Guid(0064eb002f3790247969e12119bbf9d2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '46f327daae0af2ee7331045c37a77e16') in 0.009370375 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=16aec165a270fbaa0c2debcecd19da50 DependenciesID=fbdf25b3eeb60d114fdb5bc81c91e30c StaticDependenciesID=d8cd12bb6f67af1c7f82933ceb8e1440 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000093 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Traffic Sign_stop.prefab
+  importAddress: Guid(6c862cab8ca035a448da05df5868553a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Traffic Sign_stop.prefab using Guid(6c862cab8ca035a448da05df5868553a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6b741b30d1501ba6c400dcaf34cca3bf') in 0.010027833 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=71470e1b855409a150efaba64b211c43 DependenciesID=9c24ba6fb8433daee20b53408416b9c2 StaticDependenciesID=631fe6996543ce8b8447efe190426d62 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000118 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Natures/Natures_Pot Bush_small.prefab
+  importAddress: Guid(800befcc62026a34693972077c91698d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Natures/Natures_Pot Bush_small.prefab using Guid(800befcc62026a34693972077c91698d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e798c40e17f8ee20bbc54e8fb466224f') in 0.01207575 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=13b8e3ee1d8fd6e58898ca66e9e8c63d DependenciesID=fe87ba0f728fe2157b5cd302784162af StaticDependenciesID=16e03b032f4ecfbef915c3ee0f79b997 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000217 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_House_03_color02.prefab
+  importAddress: Guid(e2ffb9183a7dce445adfb3d2d4d7bfd6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_House_03_color02.prefab using Guid(e2ffb9183a7dce445adfb3d2d4d7bfd6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'aba0a2ac1a49713222a57142e13045e5') in 0.008800958 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=05c3b58987b8abe87f8683e41d86afe5 DependenciesID=8119621f687cdba1c2686e84193f3e3c StaticDependenciesID=70c7286e25b1f1f3db603edf77d04f42 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000138 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Traffic Sign_speed limit.prefab
+  importAddress: Guid(6ade71c5c1c1d014895f70f40ed67ed5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Traffic Sign_speed limit.prefab using Guid(6ade71c5c1c1d014895f70f40ed67ed5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '26fa4f9d161a3096d97d5819b5e8c04c') in 0.011011542 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b0e1915046824ca785f9522aba983449 DependenciesID=b39d1daf9da1ed0e481f278f47cd48fc StaticDependenciesID=c914d4de93782e21c1e3b306f1a4c96f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000131 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Traffic Signal_big.prefab
+  importAddress: Guid(d4cfcf659200d7548b90a5580c3ab18f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Traffic Signal_big.prefab using Guid(d4cfcf659200d7548b90a5580c3ab18f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6dac6624d568dcdae5b405e21c29f191') in 0.008080625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d43182340c649dd4023d51f2e1a0c5dc DependenciesID=13f8771d6b17dc6e81b24df5407d8a37 StaticDependenciesID=85ccbe61f2ede4146b43fa3924495dd7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Bar.prefab
+  importAddress: Guid(3667b1c4d7f532647b9156782c0c80f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Bar.prefab using Guid(3667b1c4d7f532647b9156782c0c80f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9199f15a85f9c9bc2fa766738aa85d0d') in 0.011931 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9520f2a2f2948ca57bbd349319dfc7d8 DependenciesID=d512b7bb87ec3619ba06e7ae611e0947 StaticDependenciesID=ebbf7fd885864759db2471942c4f4a23 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000308 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_House_02_color01.prefab
+  importAddress: Guid(142c9543c08ae014bad9d177ad54a989) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_House_02_color01.prefab using Guid(142c9543c08ae014bad9d177ad54a989) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '65dec3af2440aa7cc9b665d741cacb30') in 0.010507958 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=39b0ea7756f0000814cd004c145ad7cc DependenciesID=f7795105ffbeb3e69db1d4ec7340efd1 StaticDependenciesID=2701d98d70ca399d17b4dacbb3b4e373 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000083 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Natures/Natures_Bush_01.prefab
+  importAddress: Guid(31bbda51eeab02f44a8e92a7da2f5ff8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Natures/Natures_Bush_01.prefab using Guid(31bbda51eeab02f44a8e92a7da2f5ff8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9f4cabe2058cb50a796885a72094f2ed') in 0.009139875 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e4808d8dd658940a8e7d0a93349b7d56 DependenciesID=68741c52ac22c305a40a18d6dff9a4c1 StaticDependenciesID=abc646df14db6c8119d2e9c95647221c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000847 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Natures/Natures_Rock_Big.prefab
+  importAddress: Guid(dac1a631b172e66469fb09e9987bcf57) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Natures/Natures_Rock_Big.prefab using Guid(dac1a631b172e66469fb09e9987bcf57) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '807814e0abcc1de13375afc80d80217e') in 0.011367875 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7b0517b6b6b08b9111dcbc45f41f6eb8 DependenciesID=9056827183aabd1cc46ec9d828f43dd8 StaticDependenciesID=9ec121dc9bdd23fa932bd78fb383447e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001161 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Natures/Natures_Grass Tile.prefab
+  importAddress: Guid(b74c48c2e73e17c418c9394124b75daf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Natures/Natures_Grass Tile.prefab using Guid(b74c48c2e73e17c418c9394124b75daf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c2f0b63c59df7281fa73546179b38e5f') in 0.007901083 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a5dd8695e82aea2bb182a690685e2158 DependenciesID=12eb836d3f990088fef97b417ec086d3 StaticDependenciesID=6abc39288df716b2477d30b3304e1254 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001283 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Natures/Natures_Grass Fence.prefab
+  importAddress: Guid(b14aef9a05449784da6735de9ec90b24) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Natures/Natures_Grass Fence.prefab using Guid(b14aef9a05449784da6735de9ec90b24) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b503d0241a6440ea0be1eaa1904a2772') in 0.011683875 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cc1ee1cf7fe6e34188e33430841a7b54 DependenciesID=cae274f6c258f267c0d7f1eb38bffa8b StaticDependenciesID=aa1824f463d33434d6cd29bff96fb6cc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000350 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_House_01_color02.prefab
+  importAddress: Guid(1f284b42849610642bfb5d418a57840b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_House_01_color02.prefab using Guid(1f284b42849610642bfb5d418a57840b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9ccb54ac6eae208803496a62dfbd0eba') in 0.00900375 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f907371a6fd12b0bc046ad39af2ac47d DependenciesID=29c93f0619fc93a084e0f1eb219962b4 StaticDependenciesID=a76b7906ea8bf6c6bd1f9843d39271ac 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000106 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Building_Factory.fbx
+  importAddress: Guid(932be02d2912c394786d8ec1d2007f18) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Building_Factory.fbx using Guid(932be02d2912c394786d8ec1d2007f18) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0e945815d21fb1ddb853e5bbad4f8bd5') in 0.011666792 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2ccf0bba9a3a605579354f6c080b01df DependenciesID=eccc8f9e356e94cb0c47a0461c92d43a StaticDependenciesID=52a99c10c3a92fcfaf03a7ae906c0919 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000220 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Vehicle_Container_color01.mat
+  importAddress: Guid(992fb1e4bf06a5b488783670728d3f46) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Vehicle_Container_color01.mat using Guid(992fb1e4bf06a5b488783670728d3f46) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f42f6bde8a17f94eff612fd2a382211e') in 0.003957834 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1190d75f9ea70e2fd1072af8ad845c95 DependenciesID=41333aaf8676219acf11890e0e2ee3ce StaticDependenciesID=dea3f5855b13fa1c87327a9b7e06a0b4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000229 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Road Split Line.fbx
+  importAddress: Guid(63ec040e5e2c7354191119a82429932a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Road Split Line.fbx using Guid(63ec040e5e2c7354191119a82429932a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '67261b5bfeac90e48ff870791979bfb5') in 0.011455458 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bdb347147933875d93eee141af1febcf DependenciesID=29064fe6eaccbd9f468e28e7f8da7dfa StaticDependenciesID=065219bdd605df7e9cf3d4361b60a07e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000076 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Building_Fast Food.fbx
+  importAddress: Guid(4ddf9dbec6534a14a9612193ee06f4d2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Building_Fast Food.fbx using Guid(4ddf9dbec6534a14a9612193ee06f4d2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '140fc65f36aa9a1cdf161bcddd07035a') in 0.015156875 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ae4e83b9e21b80a42e88b9f19f56113a DependenciesID=6239acf2a9404fec334fcb5e029b82c4 StaticDependenciesID=e7b0f379614d850095a004401138223d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Models/Building_House_01_color01.fbx
+  importAddress: Guid(6fddb771ca917c6498310bcc16a817e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Models/Building_House_01_color01.fbx using Guid(6fddb771ca917c6498310bcc16a817e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5926ff0589e3e1ea83b8a80b55ef42f9') in 0.013981917 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=73a2a6e080c35fe8d1eaf0579c71fdb8 DependenciesID=3cdf3ef8f73274afa8b617063d2d9785 StaticDependenciesID=f585f31549ae0555eda04fad4b63d480 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000091 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Coffee Shop.prefab
+  importAddress: Guid(e1d9101af5d96d94ca99efe2de0bac21) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Coffee Shop.prefab using Guid(e1d9101af5d96d94ca99efe2de0bac21) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '38424a6aa6869114fe081eaa04fb851c') in 0.009183834 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ab5abdeefce04325de7cd3709b3883a8 DependenciesID=49e9c93299b25dbc5dbfa27d49ccbcd7 StaticDependenciesID=df2956bae4a7b83a7a6837d1bcd115f5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000226 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Roof Helipad.prefab
+  importAddress: Guid(796948bfa75e5ee4ba5a68eabfa08ec3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Roof Helipad.prefab using Guid(796948bfa75e5ee4ba5a68eabfa08ec3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5a35d0515f9632152de29129947a76e0') in 0.012042708 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=afb8fceb3c4381829dd09ac87a6c560e DependenciesID=422f4e316790bc98d7da7640d136aa9a StaticDependenciesID=3df6adb5b8a27bffe72e2129c777c114 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000104 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Natures/Natures_Fir Tree.prefab
+  importAddress: Guid(2509cc5763ca17f4598bf61fd585a93e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Natures/Natures_Fir Tree.prefab using Guid(2509cc5763ca17f4598bf61fd585a93e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7814a7a062308ce776d8c64bd7a8cc63') in 0.010831458 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0ac6ede332cb45452d6f0396a24dc6d5 DependenciesID=fe342a722e02e9ab1d0da513144d90a8 StaticDependenciesID=83d1a59ea9a1f4335494843885f14846 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Music Store.prefab
+  importAddress: Guid(1682119d19a954f4a8020f36112606ed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Music Store.prefab using Guid(1682119d19a954f4a8020f36112606ed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '21afcf98c991bd0a56a373e708630190') in 0.010068959 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3f687cc7cafa4c4d8f53eed1f7937f4a DependenciesID=ca45a4281b73f632a87c19a7e21fcc29 StaticDependenciesID=68a7ddc058ad57b6c2f3d78b097a4e4e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000147 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Traffic Control Barrier Fence.prefab
+  importAddress: Guid(484404636ac422042a24ac95512dc2d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Traffic Control Barrier Fence.prefab using Guid(484404636ac422042a24ac95512dc2d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '146038cf489e14b53f10cf6273d17601') in 0.008775416 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bd6bceebd93288e42992bb46d3b7bf6b DependenciesID=0ffb844971f00cec8f13ef3830abb0bc StaticDependenciesID=c238657bc5817de185cd26a8ef0cc810 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000105 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Hydrant.prefab
+  importAddress: Guid(e0e851c58997b9c438fae494e3412749) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Hydrant.prefab using Guid(e0e851c58997b9c438fae494e3412749) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9fab04dd1685c87935f122c9175f601c') in 0.006829625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=05ea4892ff7e84177e400de981ee8151 DependenciesID=8cca7cbede2894358cd5c94475197c14 StaticDependenciesID=6ecb50e77ab86c0d7a16f1c0861d1f01 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000116 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Super Market.prefab
+  importAddress: Guid(c3e95e72d6dba334594c3c5c37fcf18a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Super Market.prefab using Guid(c3e95e72d6dba334594c3c5c37fcf18a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1264875f814644233eb167dbee6b564f') in 0.008070708 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=88015a85244ee5c47d0a3184093f9894 DependenciesID=be525f057551d13c969f5eb23cda886e StaticDependenciesID=cb9d818ea6df83d6e6bb7c8563fef92b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Dustbin.prefab
+  importAddress: Guid(d59a4f6080634af41a616bc51af1d2d9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Dustbin.prefab using Guid(d59a4f6080634af41a616bc51af1d2d9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9b9ea53dab1ca405018e33a79a7c2eb9') in 0.006258541 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=92f8ff42c6419dc4bc2e52ea85b1c10b DependenciesID=c9ff5bb140feb6d54184d8ac6d3f2a2e StaticDependenciesID=93ff72bffed84af8b3e64c60e0119691 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000277 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Roof_prop.prefab
+  importAddress: Guid(918397a7e0523114ea408fc4eb8ca157) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Roof_prop.prefab using Guid(918397a7e0523114ea408fc4eb8ca157) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a0d7669f28714a8aa63f80b60afc176b') in 0.008799542 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b50782fb876f6ec3774ed8562e77c19e DependenciesID=60608e29d216d644cb48a8c2698c44e2 StaticDependenciesID=9ee29450c0a80eeae56904a4e98b1053 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000146 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Natures/Natures_Grass Tile Small.prefab
+  importAddress: Guid(1b0084fb56aeb6e4e90f88a0def84cf0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Natures/Natures_Grass Tile Small.prefab using Guid(1b0084fb56aeb6e4e90f88a0def84cf0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f90cf0544f4dc078a55d1a9112abe476') in 0.007736667 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=19c41f42f0936e8ee5ba2e5696d93129 DependenciesID=8fddaf44e1ef1683cef40f409e2de604 StaticDependenciesID=3ebe339d29176cbd7a6292a2f368504a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001625 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Restaurant.prefab
+  importAddress: Guid(bc532b78ce09f234ea01da2deecfe035) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Restaurant.prefab using Guid(bc532b78ce09f234ea01da2deecfe035) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'da21f8a9b8b96483f7dd2dfe9d4b4e26') in 0.006376833 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d7fc05106aaefcb977007d2344cd7d1a DependenciesID=c88c854bef4308bbe2cc5f35b84a9429 StaticDependenciesID=3faeeed9d6cf70d64cf45e5e1474db0b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000062 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_House_03_color03.prefab
+  importAddress: Guid(2dbee28eacba7dd42845e0153c4da642) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_House_03_color03.prefab using Guid(2dbee28eacba7dd42845e0153c4da642) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8fbcdd0307b357c37885c6d3a2548c87') in 0.00843975 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=81944d86a8b300cb4263c70d22e779a3 DependenciesID=24f5c14dffbce8ee2c46f15a2201580d StaticDependenciesID=a02730b9060ebbfa459cb37baee1f80b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000247 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Stadium.prefab
+  importAddress: Guid(00b78b03851cb0748b61d9005fb73b49) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Stadium.prefab using Guid(00b78b03851cb0748b61d9005fb73b49) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '14046b34bcec38370c8a462085090d27') in 0.008721417 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=23bb2eeb4c3f572462f51091d1b4eb88 DependenciesID=0bd47fd9398f4449525462c1ad410d98 StaticDependenciesID=c6f680b2d1a0ed807541074693c7b1e6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000105 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Fast Food.prefab
+  importAddress: Guid(4dc7028a3a83758439585b7c7c98cb27) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Fast Food.prefab using Guid(4dc7028a3a83758439585b7c7c98cb27) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '46fcef658a5cf76fc7971dd4a2e6097c') in 0.006546625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5c8133a37968562c0668696920e82154 DependenciesID=e61d2f4380b6cb71009fed8b0f70617e StaticDependenciesID=5ca0750be7136d7386ba510e01f1678f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000070 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Clothing.prefab
+  importAddress: Guid(0c7bcaa85c9494849bc7a0a18b7f3324) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Clothing.prefab using Guid(0c7bcaa85c9494849bc7a0a18b7f3324) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e2499662693f2f7f6c3b3348f7d47f4c') in 0.006686959 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=035b5817582db56bb11f87e267d1ffb6 DependenciesID=90f3e55e1f1b86a82b492b867c84d5d1 StaticDependenciesID=8d23872fad36a7844a0d9a6ef81876eb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000551 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Bench_2.prefab
+  importAddress: Guid(6458a4c9f91f22741a5064b5b7cfd892) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Bench_2.prefab using Guid(6458a4c9f91f22741a5064b5b7cfd892) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '33a099f2fcb634c9817ce680dbc39e87') in 0.009290208 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0febf39ae27f8dec28c03587537c07c7 DependenciesID=7a65880452871741425acd27f3227bcf StaticDependenciesID=b620e2a99f27bf0f49dc8f934ae26518 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000083 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Chicken Shop.prefab
+  importAddress: Guid(8b3eca4c34b9e1148a3c4d42a48dd5b8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Chicken Shop.prefab using Guid(8b3eca4c34b9e1148a3c4d42a48dd5b8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b7b7dbeaa4e4b3c53513456c5963efcc') in 0.0093045 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4d678a037a664b6f9f0f8a58b1a2ab07 DependenciesID=883379c552be9a5cf9f8b3ab38d27ec3 StaticDependenciesID=ab6149f08aa919535571692970757275 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000092 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Building_Fast Food.png
+  importAddress: Guid(06b4c0119aac8524ca9230c7fabe315b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Building_Fast Food.png using Guid(06b4c0119aac8524ca9230c7fabe315b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '62a90adc5e9cd34293e9e3c433c2eebb') in 0.007187208 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f0455e7f2fd362669a0ec1f0dd1838c7 DependenciesID=21d1c8015fd73379ec47c7e116179bea StaticDependenciesID=76ce8279c8f275fc45538307426dfa4b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000241 seconds.
+  path: Assets/PROMETEO - Car Controller/Scenes/Mobile Devices Demo.unity
+  importAddress: Guid(136749ef7a3080548b1664e996c901e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/PROMETEO - Car Controller/Scenes/Mobile Devices Demo.unity using Guid(136749ef7a3080548b1664e996c901e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a108c72bf75938e472816149f6bdfaee') in 0.010000709 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e2fa71f1dc105b100397c6ab11f43044 DependenciesID=aa826067ad1ec14e9c918d2b63096982 StaticDependenciesID=631368d81a8e087a1a04a0c23dc16537 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001093 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Materials/Building_House_03_color03.mat
+  importAddress: Guid(0ee6e621355b5ac4da1102c54fbb63d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Materials/Building_House_03_color03.mat using Guid(0ee6e621355b5ac4da1102c54fbb63d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '730bb94cdedb332dad1ce139db2144c7') in 0.003647458 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7a34bffa2cdeb7588b7764919512d6c8 DependenciesID=4ac7ea7b3e381dbceaf35bff6e08c67a StaticDependenciesID=503c47bad2dd08d62b8a9f682963021c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000137 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building Sky_small_color03.prefab
+  importAddress: Guid(35807f23e7899e541b60b2fb2bbb51ef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building Sky_small_color03.prefab using Guid(35807f23e7899e541b60b2fb2bbb51ef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b79980211587c92fc67c4e93a71dd895') in 0.007459291 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f6db423f89e1e2a8baa1e38b83996064 DependenciesID=6783c467c54104a212aea9a1c2cb1d2b StaticDependenciesID=840ffe84db10758e7ac1074c731cc5df 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000431 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Container_3.png
+  importAddress: Guid(8eac3f6a5408bf54683eca8076ada1d7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Textures/Vehicle_Container_3.png using Guid(8eac3f6a5408bf54683eca8076ada1d7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '491cab67d83310f329bd9fd1e5098779') in 0.011318416 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=963189fe1d5c441deef526497806ede2 DependenciesID=d0ab0bb2e30cd578709748372ea48498 StaticDependenciesID=6178eba63a8428c5ccad74bb67228048 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000133 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Bakery.prefab
+  importAddress: Guid(65abb0f1b521f834bae80ea4c9d93734) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Bakery.prefab using Guid(65abb0f1b521f834bae80ea4c9d93734) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ba5fa6829a7b9b35151b5164dba4cfa5') in 0.013543584 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=946053fd5c5380cb8f4f62bf27dcec90 DependenciesID=6daf07f7a46d381fe5cc4bca50142249 StaticDependenciesID=f75ab4c4ae0ffbd1d0c1409dd45b3e90 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000613 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Residential_color02.prefab
+  importAddress: Guid(246bcb60ae5be3744a4ea86bab749f44) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Buildings/Building_Residential_color02.prefab using Guid(246bcb60ae5be3744a4ea86bab749f44) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '049e042e3d42ae6eb60eaf9a8d726183') in 0.010187709 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1f3d54b905140d364239d2ab44c9f5d0 DependenciesID=3e206ab4b57b82834597c56ea7c2bbf6 StaticDependenciesID=ed747fe05f40fe959df6371c53796772 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000078 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road Lane Bus Stop.prefab
+  importAddress: Guid(3da5840b5d838524cb0128fbccf00053) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road Lane Bus Stop.prefab using Guid(3da5840b5d838524cb0128fbccf00053) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'aa1faaa9bf175d305e358f58041c6b97') in 0.013320333 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=343da575a4f736648f26da76c4a11f31 DependenciesID=ea281c5f2412c8646b1513810a5c824d StaticDependenciesID=33bb0e96056790303eb6618e2b6f834b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000160 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Static Wheels/Vehicle_SUV_color02.prefab
+  importAddress: Guid(b0ad868427d8c8a4b86144f9786776d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Static Wheels/Vehicle_SUV_color02.prefab using Guid(b0ad868427d8c8a4b86144f9786776d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd62ec4603a31be63f0b514c312631960') in 0.008190458 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=437b53d86c6a46cd230be901179083b8 DependenciesID=7de6e7f25054c3101f848b349523fef9 StaticDependenciesID=49575dfe7eb7acfe8a355c9adce2e836 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road Sidewalk.prefab
+  importAddress: Guid(3181f15579d1b0c46872c9980226268b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road Sidewalk.prefab using Guid(3181f15579d1b0c46872c9980226268b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6b1ac03105063a3a1fa1381a761d31a0') in 0.008990708 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=56542af63d9ca103565b869b4e074aa4 DependenciesID=62ace014092b0d3dcc01fed2d7559ab5 StaticDependenciesID=93ab4009701bc489a295f0eacab5700d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Static Wheels/Vehicle_SUV_color01.prefab
+  importAddress: Guid(288b117258616aa4f928ba6f91dc47c3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Static Wheels/Vehicle_SUV_color01.prefab using Guid(288b117258616aa4f928ba6f91dc47c3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2a7b991c39be756d842abadd0bb40136') in 0.013152625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=67659d88ef1e8770c37dcaa521adcfda DependenciesID=8738e1b9d3326b4aeae65a9d1905e100 StaticDependenciesID=586fa33a64cebcf5e1bb47e39bcf0ae5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001025 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Traffic cone.prefab
+  importAddress: Guid(52f3bf47c9c62af4588469ff668b805c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Props/Props_Traffic cone.prefab using Guid(52f3bf47c9c62af4588469ff668b805c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a92c3543aa8ed46814fe57b29f4207cb') in 0.021027125 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5a4d062623e655c3f2c0614262fc4fa0 DependenciesID=a9e03641a7c0997e017f229aa2007e49 StaticDependenciesID=b143ed104102809481bd49b00e1eaefa 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000086 seconds.
+  path: Assets/PROMETEO - Car Controller/Effects/Particle Systems/Prefabs/TireSmoke_PS.prefab
+  importAddress: Guid(ddf4ea2625767fd4bb4153e7e4009ad5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/PROMETEO - Car Controller/Effects/Particle Systems/Prefabs/TireSmoke_PS.prefab using Guid(ddf4ea2625767fd4bb4153e7e4009ad5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5cebb4f708399725be0c6af2763692d2') in 0.112677625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a47f01f1c07a8866c5ab621971d6f970 DependenciesID=f669cfb725bd29d0a80595a4e4a9997f StaticDependenciesID=bf32597a6321b9eda1de1d9c610284e4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000078 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Separated Wheels/Vehicle_Bus_color02_separate.prefab
+  importAddress: Guid(3cfde9a41ff096140a1bfec6f262d0f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Separated Wheels/Vehicle_Bus_color02_separate.prefab using Guid(3cfde9a41ff096140a1bfec6f262d0f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4c1ec525c0dcaa6b5069403ac38dc4fd') in 0.007137959 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b51668898be29716b3cd59b3d5c97401 DependenciesID=6aa379bc49402b38867d681cb2ef9e50 StaticDependenciesID=7ef8abe25214b95e02e1baeb17edca74 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 29
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000170 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road Corner_01.prefab
+  importAddress: Guid(3a7e1c0a00828fd4196c8cd24886d2ed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road Corner_01.prefab using Guid(3a7e1c0a00828fd4196c8cd24886d2ed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '40d00fdf8e2f34094baafc67da24e297') in 0.009763291 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c095a9fdf74a29ce0a824facb28fa749 DependenciesID=1f6152b90794039a3c9ec07009babf36 StaticDependenciesID=9b0bc4c9795d99b4e9352968a7ff3f88 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000177 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Static Wheels/Vehicle_Pick up Truck_color02.prefab
+  importAddress: Guid(81c050d9e127fdd45af1f6b8da476b2b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Static Wheels/Vehicle_Pick up Truck_color02.prefab using Guid(81c050d9e127fdd45af1f6b8da476b2b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '362be58ae0b65351dec69a13bc32ac33') in 0.008443709 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9d1dd6b23b071edd2c7156197e615a51 DependenciesID=1e26977d582ecfb13d1be3e247be9056 StaticDependenciesID=e229fd933cb0651db48891213cae1aaa 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000207 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Static Wheels/Vehicle_Taxi.prefab
+  importAddress: Guid(05aec82adc02f16409639716322b1673) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Static Wheels/Vehicle_Taxi.prefab using Guid(05aec82adc02f16409639716322b1673) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e381615481c8b5c6f15b450eaa428790') in 0.010804833 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7cdf28d31c66da64fdb33ed19502e486 DependenciesID=13f1885198800f11fbecc2c80c9d7cb8 StaticDependenciesID=2d55839768b569009c2be5e48bc23738 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000164 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road Corner_02.prefab
+  importAddress: Guid(8b3300d2ba52ecf409c9523f2eff5bbd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road Corner_02.prefab using Guid(8b3300d2ba52ecf409c9523f2eff5bbd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '677f34b7f0e5bccd3e1dc923a89f3653') in 0.009255667 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f136badb7b3c498b3947c3d98efbc866 DependenciesID=3e3cdcbc3b393bf686d0ad6f28b38d9f StaticDependenciesID=83a324a462050ba3245289c78a788bad 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000087 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Static Wheels/Vehicle_Truck_color01.prefab
+  importAddress: Guid(cffe1734bc43bcb47b6433ebca05c04c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Static Wheels/Vehicle_Truck_color01.prefab using Guid(cffe1734bc43bcb47b6433ebca05c04c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e7b4b1d06ba432a588abae7a785780c9') in 0.007620417 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e5d323bb236182cd785be98e35c72f9b DependenciesID=9aa6a04eeb830d566eb8fc67d2959acf StaticDependenciesID=1ba68a895f23ae5512ec6d1cd011c365 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000140 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road Lane_03.prefab
+  importAddress: Guid(85348f60323277544b2b17a2d5c20f17) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road Lane_03.prefab using Guid(85348f60323277544b2b17a2d5c20f17) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c1eabda126628a829b76649cb756f7cb') in 0.008004541 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c046ab25d3d2223ac4f2404bb98f921d DependenciesID=28fb897b7bc32f0e5eeb47c325638307 StaticDependenciesID=911af64887f5b9986a74708151172f74 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000169 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Separated Wheels/Vehicle_Bus_color01_separate.prefab
+  importAddress: Guid(de535534204e83f4e84497ac553192eb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Separated Wheels/Vehicle_Bus_color01_separate.prefab using Guid(de535534204e83f4e84497ac553192eb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4d31f160c36a849ba78fe41b11a11bb3') in 0.004981416 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7857eb6bca48b8c312839f69cdcbd8fd DependenciesID=bf17bc0c3a6c06b634bd2a7d106cfddf StaticDependenciesID=f3ec386061860fef9bf329fee48ec684 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 29
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000075 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Separated Wheels/Vehicle_Pick up Truck_color03_separate.prefab
+  importAddress: Guid(675baac8bae68964e948aabc6ff2857c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Separated Wheels/Vehicle_Pick up Truck_color03_separate.prefab using Guid(675baac8bae68964e948aabc6ff2857c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9d7aa95468b28a47506852f17956225d') in 0.007643292 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c7ba040abe2bc426ed3b0d0a8ffa4d19 DependenciesID=9ce426b772d0d2e8fa30b22dab7a294a StaticDependenciesID=5208b7bb544a03c594a2ee8eec7b58a7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 29
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000251 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Separated Wheels/Vehicle_Truck_color01_separate.prefab
+  importAddress: Guid(636cb627739652c418fcc4f683a138b1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Separated Wheels/Vehicle_Truck_color01_separate.prefab using Guid(636cb627739652c418fcc4f683a138b1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd9481b44dccd65868dffd2c6eeb6ee3b') in 0.010754125 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=361ab65b235739fe5fbdbe0d6be76c8f DependenciesID=3d420762564bae6e1705c65b9ab4d70f StaticDependenciesID=bf1a014c1e325011c4db321b47157531 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 39
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001108 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road T_Intersection_02.prefab
+  importAddress: Guid(11b412f2ff905c341be6af606611e4a3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road T_Intersection_02.prefab using Guid(11b412f2ff905c341be6af606611e4a3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a4325f39f1b95fccc877d6a9a4966139') in 0.00969475 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=021fbb0600d41b5e97721582f4d01329 DependenciesID=55171b144f8a644fd3db551f5da67198 StaticDependenciesID=6076cbdc0185e80da2ae0acabcecc749 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road Split Line.prefab
+  importAddress: Guid(0ee37198b24b2164fbbccfbe92fe5d35) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road Split Line.prefab using Guid(0ee37198b24b2164fbbccfbe92fe5d35) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a0c2ccfeb6b4831820fd03fedaa2ea40') in 0.007261542 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6010c25793f2e452cc595abc988b0000 DependenciesID=1e222bd5d891e3777846e3e0bfe5f131 StaticDependenciesID=453e64434769da5bf4c324173c9707bd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road Lane_02.prefab
+  importAddress: Guid(9bff4c4ffbc29a041a638ec3743c588d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road Lane_02.prefab using Guid(9bff4c4ffbc29a041a638ec3743c588d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9a529751a2b6f1a661bf676cb415976a') in 0.009578958 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=212b890da90909f7d265795cf030d4c3 DependenciesID=d0bdfa1bef65b4ec7aa3eaed962c63b3 StaticDependenciesID=b04412fd8029ad6b845e4c9655f3dc5e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000230 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Separated Wheels/Vehicle_Car_color01_separate.prefab
+  importAddress: Guid(d267fbb9e36c6e4458c9a8756d725a79) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Separated Wheels/Vehicle_Car_color01_separate.prefab using Guid(d267fbb9e36c6e4458c9a8756d725a79) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '40f536d1169c58182093dde58f721fc2') in 0.005422625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=634a749bf13c7bdc34828648daab3843 DependenciesID=241d99b5b108c5001888d6fb90e95eb3 StaticDependenciesID=c6063784060bee6ac77713d3536c27d2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 29
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road Intersection_02.prefab
+  importAddress: Guid(e5a98a4c41704e24eb7e4dafcc7c42b4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road Intersection_02.prefab using Guid(e5a98a4c41704e24eb7e4dafcc7c42b4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ec47ba1be606f0e2fcc48d2a71c2554c') in 0.008299792 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8a58907769a4b4725d3b26cd10cae934 DependenciesID=8dd1ae4dea6e5088d8663acd813aa62f StaticDependenciesID=f02581c9479761b522d1c1268263da16 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000105 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Separated Wheels/Vehicle_Bus_color03_separate.prefab
+  importAddress: Guid(e1697ef5073defa458e40968ffff2b30) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Separated Wheels/Vehicle_Bus_color03_separate.prefab using Guid(e1697ef5073defa458e40968ffff2b30) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a6efd61019083af8d1b16d2d7b6dfe1c') in 0.005043416 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=57936b5bc31635f3f8f709f63bbcc25e DependenciesID=0df3f697fdb27afd8eb05b6f2d91a745 StaticDependenciesID=32041f4b02e163ad61c6ff2f5870a107 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 29
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Static Wheels/Vehicle_Pick up Truck_color01.prefab
+  importAddress: Guid(93d0d450ec8b42e46b724bf2bbee330b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Static Wheels/Vehicle_Pick up Truck_color01.prefab using Guid(93d0d450ec8b42e46b724bf2bbee330b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9509dff5f2d7d587131d62ba3ec40bff') in 0.007467708 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6d2bf320e3f6c8f1038fca120132d765 DependenciesID=32ad3c9caa88f6f288017a571301de1b StaticDependenciesID=fd67cf71eb3e7829b9cc9ee1cc5b1fa1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000116 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Static Wheels/Vehicle_Bus_color03.prefab
+  importAddress: Guid(f269a0a343ed94c4e908a388c940ea06) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Static Wheels/Vehicle_Bus_color03.prefab using Guid(f269a0a343ed94c4e908a388c940ea06) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9e47b91b6e5ea16b640d7348d02942f7') in 0.010940459 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad6c8fb258b5308912f267a4321367da DependenciesID=b2530cc41e447a22971901fe3e74309c StaticDependenciesID=0c9b1639a96619b3a9a297f3c5466a99 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000098 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Separated Wheels/Vehicle_Car_color02_separate.prefab
+  importAddress: Guid(12dd350c4c7e7754b807b38a22b4d078) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Separated Wheels/Vehicle_Car_color02_separate.prefab using Guid(12dd350c4c7e7754b807b38a22b4d078) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5d064607d6b1fd89ffe6d1f6e6748593') in 0.0058185 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2ae3e42d06c05fd4e62c46fcc5ee5582 DependenciesID=1efd01d6d1984138ee95213f4599859f StaticDependenciesID=71593c8fc43335a1ccfb78c6950b3247 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 29
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road Lane_01.prefab
+  importAddress: Guid(4f32dfddb033d3e40b5841bc53cc1689) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Roads/Road Lane_01.prefab using Guid(4f32dfddb033d3e40b5841bc53cc1689) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '61b20e2ddc351082c5e5f3321caa733d') in 0.008030125 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=52cc484c43c233f0880988c19cd670f5 DependenciesID=f062d43c054272c1076634735e585136 StaticDependenciesID=1ae06e85b4b7a2b0c374ba18265cbbd9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000094 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Separated Wheels/Vehicle_Taxi_separate.prefab
+  importAddress: Guid(fba5e236738a7c940b3a8d031c307794) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Separated Wheels/Vehicle_Taxi_separate.prefab using Guid(fba5e236738a7c940b3a8d031c307794) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b076e248bbf9dda25fb5c9b569377d2b') in 0.004782292 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3273710f7f0214c4e4f1418c8cc7af74 DependenciesID=fcb7c4cf47e5f81bdafab13dcac3ab1d StaticDependenciesID=70903876a5c9663a3224e3e8b1268da8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 29
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000109 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Static Wheels/Vehicle_Car_color03.prefab
+  importAddress: Guid(c98da428142c39c42bb62c454958cd1f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Vehicles/Vehicle with Static Wheels/Vehicle_Car_color03.prefab using Guid(c98da428142c39c42bb62c454958cd1f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e30de86309c69fd2d6ddc6b8fae0e896') in 0.011441917 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bf324046f9f2052822c0740fc4d1c5ee DependenciesID=6e678b473e4384d8c04b156ec7d3c629 StaticDependenciesID=aa3146beb9e4bea757ceeab12f35af66 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000224 seconds.
+  path: Assets/SimplePoly City - Low Poly Assets/Prefab/Natures/Natures_Cube Tree.prefab
+  importAddress: Guid(8b680e0f7699a254c84ed6737b7eb53d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SimplePoly City - Low Poly Assets/Prefab/Natures/Natures_Cube Tree.prefab using Guid(8b680e0f7699a254c84ed6737b7eb53d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3671092dfed8ce15d8264dfc0abc4fc9') in 0.011048875 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6b7c452e713b46c32084927aa8e4bece DependenciesID=1f1f4d0663af6ee6d1696332c165a594 StaticDependenciesID=36061f53a1b75168f77b22e336dea604 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+

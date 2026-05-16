@@ -1,0 +1,3 @@
+repository "DrivingSimulator/DrivingSimulator@2474024645736@cloud"
+  path "/"
+    smartbranch "/main/Denzel-Changes"

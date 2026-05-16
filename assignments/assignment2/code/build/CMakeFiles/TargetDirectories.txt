@@ -1,0 +1,3 @@
+/home/ubuntu/Development/COSC471/assignment2/code/build/CMakeFiles/Rasterizer.dir
+/home/ubuntu/Development/COSC471/assignment2/code/build/CMakeFiles/edit_cache.dir
+/home/ubuntu/Development/COSC471/assignment2/code/build/CMakeFiles/rebuild_cache.dir
